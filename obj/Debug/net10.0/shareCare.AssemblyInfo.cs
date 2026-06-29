@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("shareCare")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d4e52a05b171bc695910ec49ca08d0f3f72d5d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("shareCare")]
 [assembly: System.Reflection.AssemblyTitleAttribute("shareCare")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
